@@ -13,3 +13,5 @@ description: Use on every task or question. Find a matching memory in memory/ fi
    - If it is a repeatable process, also `.claude/skills/<name>/SKILL.md`.
 4. Run `scripts/save-memory.sh` to commit and push to the session branch.
 5. Never store secrets (keys, passwords, tokens) in memory.
+
+6. Memory repo rule: push straight to `main`. If the GitHub connector gives 404, attach the repo with add_repo (push access), clone, and push to main. Do not ask which branch.

@@ -12,3 +12,4 @@ updated: 2026-12-11
 - Copy matters: headline "Request an Invitation", button "Submit Request", 4-5 fields max, styled thank-you message.
 - Embed: same cream section bg, iframe border 0, width 100%, auto-height on. Test mobile, blank-submit errors, real submit. If a rule fails, Inspect element for the real class name (varies by form version).
 - Not verified: user's actual site URL (search found other "Modern Muse" brands); ask user for it to match exact colors.
+- Click path: Sites > Forms > Builder tab > open form > Styles (paint-roller) tab > set Form Background/Width/Font > scroll to Custom CSS > paste > Save > Preview. Then Integrate tab > copy embed code > paste in website Custom Code/HTML element. UI labels may shift between GHL versions.

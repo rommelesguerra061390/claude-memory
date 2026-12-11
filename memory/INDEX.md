@@ -5,3 +5,4 @@ One line per memory. Read this first on every task.
 - [GHL workflow triggers](ghl-workflow-triggers.md) - what triggers start a GoHighLevel workflow, webhook in/out
 - [Testing note](testing-note.md) - short note confirming that testing works (2026-12-11)
 - [Cowork works](cowork-works.md) - note confirming that cowork works (2026-12-11)
+- [Where to find Cowork](where-to-find-cowork.md) - web, desktop app, mobile; desktop needed for local files (2026-12-11)

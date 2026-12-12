@@ -20,4 +20,4 @@ User's rule for this series: studio look first, every other fix sits on top.
 ## Search done
 Firecrawl: "ecommerce product photo requirements square white background 2000px shadow retouching" (excerpts only, no spec confirmed).
 
-Skill: ../skills/studio-product-shot/SKILL.md
+Skill: ../.claude/skills/studio-product-shot/SKILL.md

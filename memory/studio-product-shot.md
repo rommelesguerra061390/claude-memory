@@ -43,3 +43,10 @@ Skill: ../.claude/skills/studio-product-shot/SKILL.md
 - Highlights were barely clipped (0.07%), so nothing real to recover.
 - Lenovo calls the LOQ chassis finish "Luna Grey" (product page). No official color value found, so the match is judged by eye.
 - Next shots: one light (window), room lights and night light off, white paper in first frame, lock white balance (start near 5500K) and exposure.
+
+## Step 5: six-image listing set (2026-12-12)
+- Order: 1 main on white (no text), 2 screen + specs, 3 size with A4 for scale, 4 ports, 5 keyboard detail, 6 condition + included.
+- Doc: https://claude.ai/artifact/SExppAQFZ3Qo7R9Ao2thLF
+- Blur serial numbers, device IDs and QR stickers; never erase scratches on a used item.
+- Canva connector no longer available this session.
+- Search: Shopee cover rules (berrys.io, third party), Meta catalog image specs, Carousell LOQ listings (text only; competitor photos not viewed).

@@ -36,3 +36,10 @@ Skill: ../.claude/skills/studio-product-shot/SKILL.md
 - Canva generate-image was out of credits. Built the scene free with Blender as a Python module (`pip install bpy`): camera matched to the photo with cv2.solvePnP on the four base corners, invisible laptop stand-in for shadows, depth of field, then the real cutout composited on top. 1600px, 48 samples took about 7 minutes on 2 CPU cores.
 - Replaced the screen (it showed a job application) with a RevenueSync wallpaper.
 - Contact shadow added in OpenCV under the base.
+
+## Step 4: color match (2026-12-12, laptop photo)
+- Measured cast on the original: mild blue (white wall RGB 178,183,186); the screen alone read warm.
+- Fix: channel gains R 1.025, G 1.00, B 0.983; exposure x1.12 (about +0.35 EV); soft highlight rolloff above 215; saturation unchanged. Screen only: R 0.94, B 1.055.
+- Highlights were barely clipped (0.07%), so nothing real to recover.
+- Lenovo calls the LOQ chassis finish "Luna Grey" (product page). No official color value found, so the match is judged by eye.
+- Next shots: one light (window), room lights and night light off, white paper in first frame, lock white balance (start near 5500K) and exposure.

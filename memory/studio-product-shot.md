@@ -3,6 +3,7 @@ name: studio-product-shot
 description: Turn a phone photo of a product into a square studio store shot (first done on a laptop, 2026-12-12)
 tags: [photo, retouching, product, ecommerce]
 updated: 2026-12-12
+last used: 2026-12-12
 ---
 User's rule for this series: studio look first, every other fix sits on top.
 
@@ -21,3 +22,11 @@ User's rule for this series: studio look first, every other fix sits on top.
 Firecrawl: "ecommerce product photo requirements square white background 2000px shadow retouching" (excerpts only, no spec confirmed).
 
 Skill: ../.claude/skills/studio-product-shot/SKILL.md
+
+## Step 2: white background marketplace version (2026-12-12)
+- Reused the step 1 cutout (series rule: each fix builds on the studio look).
+- Background exactly 255 (check corner pixels). Soft contact shadow under the base only.
+- Added fine grain to rebuilt areas so they match the real surface.
+- Exports: square 2000x2000 (product about 88% of frame) and wide banner 2400x1000.
+- Color cannot be matched to the real item from one photo; ask the user to compare by eye.
+- Flag anything on a laptop screen (forms, taskbar) before it goes on a public listing.

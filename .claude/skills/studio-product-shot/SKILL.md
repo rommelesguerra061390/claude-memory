@@ -9,3 +9,5 @@ description: Use when the user uploads a product photo and wants a studio-style,
 5. Level, place on a near-white seamless backdrop, add contact and soft shadow, square crop, 2000x2000.
 6. Look at the result, fix seams, then deliver.
 7. Say what was rebuilt. Keep true colors.
+8. Marketplace white: background 255, contact shadow only, export square 2000x2000 and banner 2400x1000, verify corner pixels.
+9. Check what a screen shows before a public listing.

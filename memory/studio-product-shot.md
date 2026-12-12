@@ -30,3 +30,9 @@ Skill: ../.claude/skills/studio-product-shot/SKILL.md
 - Exports: square 2000x2000 (product about 88% of frame) and wide banner 2400x1000.
 - Color cannot be matched to the real item from one photo; ask the user to compare by eye.
 - Flag anything on a laptop screen (forms, taskbar) before it goes on a public listing.
+
+## Step 3: lifestyle scene (2026-12-12)
+- Brand used: RevenueSync (mortgage, real estate, service-business buyers): warm oak desk, window light from the left, coffee cup, navy notebook with brass pen, potted plant.
+- Canva generate-image was out of credits. Built the scene free with Blender as a Python module (`pip install bpy`): camera matched to the photo with cv2.solvePnP on the four base corners, invisible laptop stand-in for shadows, depth of field, then the real cutout composited on top. 1600px, 48 samples took about 7 minutes on 2 CPU cores.
+- Replaced the screen (it showed a job application) with a RevenueSync wallpaper.
+- Contact shadow added in OpenCV under the base.
